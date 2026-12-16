@@ -1,0 +1,16 @@
+// Migrated GT assembler table recipes from scripts/thaumcraft/thaumstic.zs
+mods.gregtech.assembler.recipeBuilder()
+    .inputs(ore('slabWood') * 5, ore('stickWood') * 2, ore('screwGold'))
+    .outputs(item('thaumcraft:table_wood'))
+    .circuitMeta(10)
+    .duration(100)
+    .EUt(8)
+    .buildAndRegister()
+
+mods.gregtech.assembler.recipeBuilder()
+    .inputs(item('thaumcraft:slab_arcane_stone') * 3, ore('stone') * 4)
+    .outputs(item('thaumcraft:table_stone'))
+    .circuitMeta(10)
+    .duration(100)
+    .EUt(8)
+    .buildAndRegister()

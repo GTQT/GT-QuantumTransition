@@ -64,7 +64,6 @@ mods.tconstruct.Casting.removeTableRecipe(<tconstruct:cast_custom:4>);
 mods.tconstruct.Melting.addRecipe(<liquid:glass> * 1000,<tconstruct:clear_glass>);
 //铸模
 //铝
-mods.tconstruct.Melting.addRecipe(<liquid:aluminium> * 72,<gtqtcore:misc>);
 mods.tconstruct.Melting.addRecipe(<liquid:aluminium> * 144,<ore:ingotAluminium>);
 //耐酸铝
 mods.tconstruct.Alloy.removeRecipe(<liquid:alumite>);

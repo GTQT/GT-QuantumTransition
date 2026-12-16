@@ -54,7 +54,7 @@
     "weight": 20
   },
   {
-    "content": "gtsteam:gts_meta_item_1:1",
+    "content": "gtqtcore:gtqt_meta_item_1:600",
     "amount": {
       "min": 1,
       "max": 4
@@ -81,7 +81,7 @@
     "weight": 5
   },
   {
-    "content": "gtsteam:gts_meta_item_1:2",
+    "content": "gtqtcore:gtqt_meta_item_1:601",
     "amount": {
       "min": 1,
       "max": 4
@@ -108,7 +108,7 @@
     "weight": 5
   },
   {
-    "content": "gtsteam:gts_meta_item_1:3",
+    "content": "gtqtcore:gtqt_meta_item_1:603",
     "amount": {
       "min": 1,
       "max": 4
