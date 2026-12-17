@@ -1,6 +1,6 @@
 {
-  "packName": "PlaceHolder name",
-  "packId": "placeholdername",
+  "packName": "GT-QuantumTransition",
+  "packId": "gtqt",
   "version": "1.0.0",
   "debug": false,
   "loaders": {
