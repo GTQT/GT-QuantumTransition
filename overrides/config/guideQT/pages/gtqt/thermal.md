@@ -76,4 +76,14 @@ $$Q_s = C_s (T_m - 293), \qquad Q_l = Q_s + L$$
 | **工艺温差** | `当前温度 - 配方最低温度` | 绿色正值表示达到工艺温度；红色负值表示仍在预热或供热不足 |
 | **耐温余量** | `耐温上限 - 当前峰值温度` | 无配方温度要求时，显示离容器耐温上限还有多少缓冲 |
 
-下一步推荐阅读：<a href="page:gtqt/regulator">热流调节覆盖板用法</a>、<a href="page:gtqt/exchange">外部热/冷交换模块</a>。
+## 互动实验：显热铜储热 vs 铝硅 PCM 稳温对比
+
+直接在下方拖动滑块或点击切换按钮，对比间歇供热工况下显热储热与相变潜热的温度纹波与续航差异，或点卡片右上角跳转完整 `/thermalsim` 面板：
+
+```simulation
+scene: gtqtcore:network_compare
+preset: pcm_storage
+height: 280
+```
+
+下一步推荐阅读：<a href="page:gtqt/regulator">热流调节覆盖板用法</a>、<a href="page:gtqt/exchange">外部热/冷交换模块</a>、<a href="page:gtqt/troubleshooting">典型事故与故障复现台</a>。
