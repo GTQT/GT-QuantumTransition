@@ -15771,7 +15771,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "gtfo_stearin"
+                "FluidName:8": "stearin"
               }
             }
           },
@@ -35746,8 +35746,8 @@
           "desc:8": "辐射！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 20,
-            "id:8": "supercritical:mte"
+            "Damage:2": 977,
+            "id:8": "gregtech:mte"
           },
           "name:8": "辐如东海"
         }
@@ -35779,8 +35779,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 20,
-              "id:8": "supercritical:mte"
+              "Damage:2": 977,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -39225,8 +39225,8 @@
           "desc:8": "这台机器可能比起是一台产能机器，更像是解决材料痛点的机器。它的机制如你所见，无比复杂。\n\n喜欢我核物理吗（笑）",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 2,
-            "id:8": "supercritical:mte"
+            "Damage:2": 1110,
+            "id:8": "gregtech:mte"
           },
           "name:8": "核裂变",
           "tasklogic:8": "OR"
@@ -39259,8 +39259,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "supercritical:mte"
+              "Damage:2": 1110,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -39276,8 +39276,8 @@
           "desc:8": "如果你不想球床裂变，只是想获得方便的发电法，那就试试这个。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 20,
-            "id:8": "supercritical:mte"
+            "Damage:2": 977,
+            "id:8": "gregtech:mte"
           },
           "name:8": "利用同位素温差发电！"
         }
@@ -39302,8 +39302,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 20,
-              "id:8": "supercritical:mte"
+              "Damage:2": 977,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -55828,8 +55828,8 @@
           "desc:8": "这题我会！这个叫做酸酐没错叭！窝很厉害叭www\n\n多夸夸窝也...也不是不可以哦？（挺起基本没有的胸）",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 508,
-            "id:8": "supercritical:meta_dust"
+            "Damage:2": 459,
+            "id:8": "gregtech:meta_dust"
           },
           "name:8": "简单化学课"
         }
@@ -55854,8 +55854,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 508,
-              "id:8": "supercritical:meta_dust"
+              "Damage:2": 459,
+              "id:8": "gregtech:meta_dust"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -67875,8 +67875,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 1,
-            "id:8": "supercritical:mte"
+            "Damage:2": 1274,
+            "id:8": "gregtech:mte"
           },
           "name:8": "热交换"
         }
@@ -67908,8 +67908,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 1,
-              "id:8": "supercritical:mte"
+              "Damage:2": 1274,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -79297,8 +79297,8 @@
           "desc:8": "冷却刚刚反应完的燃料棒",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 3,
-            "id:8": "supercritical:mte"
+            "Damage:2": 1275,
+            "id:8": "gregtech:mte"
           },
           "name:8": "乏燃料池",
           "tasklogic:8": "OR"
@@ -79331,8 +79331,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 3,
-              "id:8": "supercritical:mte"
+              "Damage:2": 1275,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -79507,8 +79507,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 34,
-            "id:8": "supercritical:mte"
+            "Damage:2": 699,
+            "id:8": "gregtech:mte"
           },
           "name:8": "处理产物的最佳方法"
         }
@@ -79533,8 +79533,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 34,
-              "id:8": "supercritical:mte"
+              "Damage:2": 699,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -100405,8 +100405,8 @@
           "desc:8": "你有两种方法获取他，用于制作黑色棒棒",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 501,
-            "id:8": "supercritical:meta_dust"
+            "Damage:2": 2089,
+            "id:8": "gregtech:meta_dust"
           },
           "name:8": "获取耗尽铀二氧化物",
           "tasklogic:8": "OR"
@@ -100453,8 +100453,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 501,
-              "id:8": "supercritical:meta_dust"
+              "Damage:2": 2089,
+              "id:8": "gregtech:meta_dust"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -106785,8 +106785,8 @@
           "desc:8": "模板",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 4,
-            "id:8": "supercritical:mte"
+            "Damage:2": 1276,
+            "id:8": "gregtech:mte"
           },
           "name:8": "提纯六氟化铀"
         }
@@ -106818,8 +106818,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 4,
-              "id:8": "supercritical:mte"
+              "Damage:2": 1276,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -106829,12 +106829,12 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "supercritical:gas_centrifuge_casing"
+              "id:8": "gregtech:gas_centrifuge_casing"
             },
             "1:10": {
               "Count:3": 1,
               "Damage:2": 1,
-              "id:8": "supercritical:nuclear_casing"
+              "id:8": "gregtech:nuclear_casing"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
