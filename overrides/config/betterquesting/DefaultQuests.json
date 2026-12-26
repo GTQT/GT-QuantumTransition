@@ -3784,7 +3784,7 @@
             "0:10": {
               "Count:3": 64,
               "Damage:2": 134,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -6982,8 +6982,8 @@
           "desc:8": "很厉害的压缩机",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 10,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1440,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "压的太慢了"
         }
@@ -7015,8 +7015,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 10,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1440,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -8332,8 +8332,8 @@
           "desc:8": "如果你已经有了一些钢的话，你可以来看看这款工业级的土高炉。\n\n它可以使用总线来进行物品交互，这是它除了速度以外，和普通土高炉的巨大区别。此外，它能够通过添加附属结构以后调整风量，从而加快熔炼，最快可达6秒1个钢（使用焦煤）！\n\n具体配方机制详见JEI介绍。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 6,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1403,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "并行土高炉？愚蠢的决定。"
         }
@@ -8365,8 +8365,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 6,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1403,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -8784,7 +8784,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 21,
-              "id:8": "drtech:meta_items_mymod",
+              "id:8": "drtech:meta_items",
               "tag:10": {
                 "Charge:4": 1200000
               }
@@ -9864,7 +9864,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "gtqtcore:multiblock_glass1"
+            "id:8": "gtqtcore:glass_casing"
           },
           "ismain:1": 1,
           "name:8": "玻璃心的新玻璃"
@@ -9908,7 +9908,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "gtqtcore:multiblock_glass1"
+              "id:8": "gtqtcore:glass_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -10200,7 +10200,7 @@
             },
             "1:10": {
               "Count:3": 12,
-              "id:8": "gtqtcore:multiblock_glass1"
+              "id:8": "gtqtcore:glass_casing"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -10499,7 +10499,7 @@
             },
             "3:10": {
               "Count:3": 1,
-              "id:8": "gtqtcore:multiblock_glass1"
+              "id:8": "gtqtcore:glass_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -12653,7 +12653,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 73,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "谁逃跑啊"
         }
@@ -12683,7 +12683,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 73,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             },
             "1:10": {
               "Count:3": 1,
@@ -13802,7 +13802,7 @@
             "1:10": {
               "Count:3": 64,
               "Damage:2": 100,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           }
         }
@@ -13971,8 +13971,8 @@
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 6,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1403,
+              "id:8": "gtqtcore:mte"
             },
             "2:10": {
               "Count:3": 1,
@@ -15151,7 +15151,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethanol"
+                "FluidName:8": "bio.ethanol"
               }
             },
             "2:10": {
@@ -15256,7 +15256,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethanol"
+                "FluidName:8": "bio.ethanol"
               }
             },
             "1:10": {
@@ -15355,7 +15355,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "diesel"
+                "FluidName:8": "fuel"
               }
             }
           },
@@ -15605,7 +15605,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethanol"
+                "FluidName:8": "bio.ethanol"
               }
             }
           },
@@ -17469,7 +17469,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "dense_hydrazine_mixture_fuel"
+                "FluidName:8": "dense_hydrazine_fuel_mixture"
               }
             },
             "3:10": {
@@ -17477,7 +17477,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "methylhydrazine_nitrate_rocket_fuel"
+                "FluidName:8": "mmh_nitrate_rocket_fuel"
               }
             }
           },
@@ -17662,7 +17662,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethyl_tertbutyl_ether"
+                "FluidName:8": "anti_knock_agent"
               }
             },
             "1:10": {
@@ -17828,8 +17828,8 @@
           "desc:8": "蒸汽洗矿机。等等，为什么你要做这个？",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 13,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1443,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "洗的太慢了"
         }
@@ -17861,8 +17861,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 13,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1443,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -17878,8 +17878,8 @@
           "desc:8": "没啥用的提取机",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 11,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1441,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "吸的太慢了"
         }
@@ -17911,8 +17911,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 11,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1441,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -21289,7 +21289,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "phenolic"
+              "FluidName:8": "phenolic_resin"
             }
           },
           "ismain:1": 1,
@@ -21348,7 +21348,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "phenolic"
+                "FluidName:8": "phenolic_resin"
               }
             }
           },
@@ -26120,8 +26120,8 @@
           "desc:8": "§d数字存储学§r，在之前的研究计划里你并没有设想到会有这门学问，对于大部分略懂现代物理学的人来说，将物品“数字化”来进行存储是绝对无法想象的，简直听上去是上帝的活计。不过，你认为神秘学可以解释这种存储手法为什么可以实现。\n\n§4本任务奖励16个AE的赛特斯石英，用于你解锁神秘研究，不要弄丢了！§r\n\n首先，根据你初步的研究，世界上充满了魔力——按照古代神秘学者的说法，灵气，而灵气又可以被细分为六大基本元素——他们称之为源质，或者要素。你长期和交错世界的要素矿打交道，在你的研究中，这些所谓的要素和现代物理学说的元素完全是两码事：比起是一种物质，它们更像是不同的能量表现形式。因此，一个“意志参与的”物品一般来说总是可以以神秘使的炼金手法被分解为要素的排列组合，而反过来要素又可以轻易地构建出新的物品。\n\n你认为神秘使的炼金过程就是你需要的研究对象，看似简单的坩埚炼金背后，其实蕴含着§6“所有物质都可以被化归回基本要素”§r的思想。这里的重点是发现一种核心炼金材料，而在摆弄了你的第一口坩埚以后，你觉得§a石英§r是你想寻找的那个答案：它早就深入人类的生活，得到了神秘使的高度开发，在很长一段历史中都被作为吸收坩埚里面多余要素的手段，这体现出石英的空白性、中介性。正是因为石英本身可以是纯净的要素载体，你猜测，经由石英来把物质转换为要素是可行的，反过来也应该可以。\n\n数字化存储物品成为可能，这让你激动万分。在对于下界的探索中，你发现了几种不同的石英，它们的神秘学特征让你十分着迷。其中，§a赛特斯石英§r的开采毫无疑问是一项里程碑：它和一般的石英在物理、化学性质上近乎一致，但是魔法性质却大相径庭，展现出惊人的可塑性。把它理解为二氧化硅实在是太过肤浅：和泥土里的那些二氧化硅比起来，这些水晶质感的二氧化硅可能可以改变整个工业体系。\n\n你已经草拟了几个可能的注魔配方，现在只剩下把它们付诸实践了。\n",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 7,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:fluix_crystal"
           },
           "name:8": "新神秘学分支5：数字存储学"
         }
@@ -26139,17 +26139,17 @@
             },
             "1:10": {
               "Count:3": 8,
-              "Damage:2": 140,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:quartz_fiber"
             },
             "2:10": {
               "Count:3": 16,
-              "id:8": "appliedenergistics2:material"
+              "id:8": "ae2:certus_quartz_crystal"
             },
             "3:10": {
               "Count:3": 16,
-              "Damage:2": 8,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:fluix_dust"
             }
           }
         }
@@ -28177,7 +28177,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "gtqtcore:bending_cylinder",
+              "id:8": "gregtech:bending_cylinder",
               "tag:10": {
                 "DisallowContainerItem:1": 0,
                 "GT.Behaviours:10": {},
@@ -30293,8 +30293,8 @@
           "desc:8": "合金窑可以以极快的速度熔炼合金！这算什么？\n\n它需要持续消耗岩浆。你可以考虑多打几桶来供应它。\n\n§a注意：这个机器的原材料需要搅拌机，在蒸汽时代，你必须探索支线任务来获取搅拌机了。你可以考虑使用机械时代的旋转能搅拌机（不太推荐），或者使用ULV阶段的简易混合机（推荐）。§r",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 1,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1400,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "最强合金炉"
         }
@@ -30307,7 +30307,7 @@
           "rewards:9": {
             "0:10": {
               "Count:3": 9,
-              "id:8": "gtsteam:multiblock_casing0"
+              "id:8": "gtqtcore:steam_casing"
             },
             "1:10": {
               "Count:3": 1,
@@ -30315,8 +30315,8 @@
             },
             "2:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 3083,
+              "id:8": "gtqtcore:mte"
             }
           }
         }
@@ -30327,8 +30327,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 1,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1400,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -30338,13 +30338,13 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 3083,
+              "id:8": "gtqtcore:mte"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 3,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 3084,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -31334,7 +31334,7 @@
             },
             "1:10": {
               "Count:3": 4,
-              "id:8": "appliedenergistics2:storage_cell_16k",
+              "id:8": "ae2:item_storage_cell_16k",
               "tag:10": {}
             }
           }
@@ -31346,21 +31346,21 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:controller"
+              "id:8": "ae2:controller"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 360,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:crafting_terminal"
             },
             "2:10": {
               "Count:3": 16,
-              "Damage:2": 16,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:fluix_glass_cable"
             },
             "3:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:drive"
+              "id:8": "ae2:drive"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -36112,8 +36112,8 @@
           "desc:8": "你利用纯粹的科技解锁了这些，但这值得吗？\n\n好吧，应该还是很值得的。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 22,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:logic_processor"
           },
           "name:8": "科技侧的胜利-应用能源！！！"
         }
@@ -36138,18 +36138,18 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 23,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:calculation_processor"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 24,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:engineering_processor"
             },
             "2:10": {
               "Count:3": 1,
-              "Damage:2": 22,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:logic_processor"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -36803,8 +36803,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 2,
-            "id:8": "gcym:mte"
+            "Damage:2": 1201,
+            "id:8": "gregtech:mte"
           },
           "ismain:1": 1,
           "name:8": "一个恶心的炉子"
@@ -36837,8 +36837,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gcym:mte"
+              "Damage:2": 1201,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -37386,8 +37386,8 @@
           "desc:8": "铱可能是铂系金属里面最难被化学腐蚀的一种了。我们从氯酸钠开始做。\n\n顺带一提，你可以用这个来催化电解水，虽然它被削弱过已经没那么强了。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 87,
-            "id:8": "gregtechfoodoption:meta_dust"
+            "Damage:2": 706,
+            "id:8": "gtqtcore:meta_dust"
           },
           "name:8": "铂处理-主要线路-最耐酸的金属？"
         }
@@ -37412,8 +37412,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 87,
-              "id:8": "gregtechfoodoption:meta_dust"
+              "Damage:2": 706,
+              "id:8": "gtqtcore:meta_dust"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -39985,8 +39985,8 @@
           "desc:8": "A：我有一计。\n\nB：你也有计？\n\nA：令碳化钽为TAC队，这样TAC队有了特种陶瓷的强度，就可以打败超兽啦！\n\nB：这样下去，TAC队要毁了！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 8,
-            "id:8": "gcym:meta_ingot"
+            "Damage:2": 2083,
+            "id:8": "gregtech:meta_ingot"
           },
           "name:8": "钨钢还是陶瓷还是塔克队"
         }
@@ -40011,8 +40011,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 8,
-              "id:8": "gcym:meta_ingot"
+              "Damage:2": 2083,
+              "id:8": "gregtech:meta_ingot"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -40071,8 +40071,8 @@
           "desc:8": "我知道你们老玩家是怎么叫这台机器的，请你们不要说出来，为了大家的晚饭胃口。\n\n温馨提示：这台机器如你所见是打开GCYM的钥匙，而在GTQT整合包，GCYM大机器被重做了，强度有了很高的提升，现在或许大机器可以让你真的爽很久。至少，大机器的总线分离功能和AE的绝妙配合是你一定不愿意错过的。\n\n列出了其他你需要的合金。这是GCYM钦定的，没办法喵。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 2,
-            "id:8": "gcym:mte"
+            "Damage:2": 1201,
+            "id:8": "gregtech:mte"
           },
           "name:8": "文明GT人"
         }
@@ -40104,8 +40104,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gcym:mte"
+              "Damage:2": 1201,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -40912,8 +40912,8 @@
           "desc:8": "其实就是另一种哈氏合金。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 4,
-            "id:8": "gcym:meta_ingot"
+            "Damage:2": 2077,
+            "id:8": "gregtech:meta_ingot"
           },
           "name:8": "X战警"
         }
@@ -40938,8 +40938,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 4,
-              "id:8": "gcym:meta_ingot"
+              "Damage:2": 2077,
+              "id:8": "gregtech:meta_ingot"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -40955,8 +40955,8 @@
           "desc:8": "曾经也有一个姓马的人做有时效性的东西，后来他放完暑假就放寒假。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 2,
-            "id:8": "gcym:meta_ingot"
+            "Damage:2": 2074,
+            "id:8": "gregtech:meta_ingot"
           },
           "name:8": "老马，唉，老马"
         }
@@ -40981,8 +40981,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gcym:meta_ingot"
+              "Damage:2": 2074,
+              "id:8": "gregtech:meta_ingot"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45297,7 +45297,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:creative_energy_cell"
+            "id:8": "ae2:creative_energy_cell"
           },
           "ismain:1": 1,
           "name:8": "扬帆起航",
@@ -45312,7 +45312,7 @@
           "rewards:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:color_applicator",
+              "id:8": "ae2:color_applicator",
               "tag:10": {}
             }
           }
@@ -45391,7 +45391,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:controller"
+            "id:8": "ae2:controller"
           },
           "ismain:1": 1,
           "name:8": "刻在dna里面的大框架？"
@@ -45419,7 +45419,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:controller"
+              "id:8": "ae2:controller"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45436,7 +45436,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:drive"
+            "id:8": "ae2:drive"
           },
           "ismain:1": 1,
           "name:8": "大箱子！"
@@ -45464,7 +45464,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:drive"
+              "id:8": "ae2:drive"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45481,8 +45481,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 16,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:fluix_glass_cable"
           },
           "ismain:1": 1,
           "name:8": "最基本的线缆"
@@ -45510,8 +45510,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 16,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:fluix_glass_cable"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45527,8 +45527,8 @@
           "desc:8": "后面需要套娃吗？我觉得还是需要的。注意，这个不只是用来合成元件（硬盘），还有别的功能。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 35,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_1k"
           },
           "name:8": "最小的物品存储组件-1k"
         }
@@ -45555,8 +45555,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 35,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_1k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45692,8 +45692,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 36,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_4k"
           },
           "name:8": "4k"
         }
@@ -45720,8 +45720,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 36,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_4k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45737,8 +45737,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 37,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_16k"
           },
           "name:8": "16k"
         }
@@ -45765,8 +45765,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 37,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_16k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45782,8 +45782,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 38,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_64k"
           },
           "name:8": "64k"
         }
@@ -45810,8 +45810,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 38,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_64k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46128,8 +46128,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 380,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:terminal"
           },
           "ismain:1": 1,
           "name:8": "查看你的网络状态"
@@ -46157,8 +46157,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 380,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:terminal"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46175,8 +46175,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 180,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:semi_dark_monitor"
           },
           "ismain:1": 1,
           "name:8": "不是，哥们.jpg"
@@ -46204,8 +46204,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 180,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:semi_dark_monitor"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46221,7 +46221,7 @@
           "desc:8": "用这个，你可以轻松查看网络的用电状况，设备数量，还能潜行迅速拆卸任意元件。",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:network_tool"
+            "id:8": "ae2:network_tool"
           },
           "name:8": "网络工程师"
         }
@@ -46248,7 +46248,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:network_tool"
+              "id:8": "ae2:network_tool"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46265,8 +46265,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 360,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:crafting_terminal"
           },
           "ismain:1": 1,
           "name:8": "合成站，但是ae"
@@ -46294,8 +46294,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 360,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:crafting_terminal"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46402,8 +46402,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 340,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:pattern_encoding_terminal"
           },
           "ismain:1": 1,
           "name:8": "自动合成~"
@@ -46431,8 +46431,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 340,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:pattern_encoding_terminal"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46537,8 +46537,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 260,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:export_bus"
           },
           "ismain:1": 1,
           "name:8": "最基本的两种网络总线"
@@ -46566,13 +46566,13 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 240,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:import_bus"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 260,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:export_bus"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46588,8 +46588,8 @@
           "desc:8": "我不可能全都教你吧？自己探索！（大多数在GT整合包用得不多）",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 300,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:annihilation_plane"
           },
           "name:8": "其他面板"
         }
@@ -46616,8 +46616,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 300,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:annihilation_plane"
             },
             "1:10": {
               "Count:3": 1,
@@ -46631,8 +46631,8 @@
             },
             "3:10": {
               "Count:3": 1,
-              "Damage:2": 320,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:formation_plane"
             },
             "4:10": {
               "Count:3": 1,
@@ -46654,8 +46654,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 220,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:storage_bus"
           },
           "ismain:1": 1,
           "name:8": "复杂难解..."
@@ -46683,8 +46683,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 220,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:storage_bus"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46797,7 +46797,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:certus_quartz_wrench"
+            "id:8": "ae2:certus_quartz_wrench"
           },
           "ismain:1": 1,
           "name:8": "什么是子网？"
@@ -46912,8 +46912,8 @@
           "desc:8": "使用这个样板扩展卡，来让你的单个接口能放下更多的样板。最多可以装三个！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 58,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:pattern_expansion_card"
           },
           "name:8": "增广！"
         }
@@ -46940,8 +46940,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 58,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:pattern_expansion_card"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46957,8 +46957,8 @@
           "desc:8": "卡是另一个ae的有趣功能。有各种各样的卡片，可以装载在卡片所指定的那些设备上发挥独特功能。现在做一些卡吧！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 25,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:basic_card"
           },
           "name:8": "卡牌大师"
         }
@@ -46970,8 +46970,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 25,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:basic_card"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46987,8 +46987,8 @@
           "desc:8": "更好的卡。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 28,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:advanced_card"
           },
           "name:8": "卡牌宗师"
         }
@@ -47000,8 +47000,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 28,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:advanced_card"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47017,8 +47017,8 @@
           "desc:8": "主要用来让网络里面的各种东西跑的更快。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 30,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:speed_card"
           },
           "name:8": "加速卡"
         }
@@ -47045,8 +47045,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 30,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:speed_card"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47063,7 +47063,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:crafting_unit"
+            "id:8": "ae2:crafting_unit"
           },
           "ismain:1": 1,
           "name:8": "超级计算机"
@@ -47091,7 +47091,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:crafting_unit"
+              "id:8": "ae2:crafting_unit"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47108,7 +47108,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:crafting_storage_64k"
+            "id:8": "ae2:64k_crafting_storage"
           },
           "ismain:1": 1,
           "name:8": "自动合成处理器"
@@ -47140,19 +47140,19 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:crafting_storage_1k"
+              "id:8": "ae2:1k_crafting_storage"
             },
             "1:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:crafting_storage_4k"
+              "id:8": "ae2:4k_crafting_storage"
             },
             "2:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:crafting_storage_16k"
+              "id:8": "ae2:16k_crafting_storage"
             },
             "3:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:crafting_storage_64k"
+              "id:8": "ae2:64k_crafting_storage"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -47169,8 +47169,8 @@
           "desc:8": "容量卡：给某些设备加大配置容量，必备。\n合成卡：让网络自己干合成的活！\n量子链接卡：链接量子桥。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 27,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:capacity_card"
           },
           "name:8": "比较重要的卡"
         }
@@ -47197,13 +47197,13 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 27,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:capacity_card"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 53,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:crafting_card"
             },
             "2:10": {
               "Count:3": 1,
@@ -47255,8 +47255,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 52,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:blank_pattern"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47273,7 +47273,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:molecular_assembler"
+            "id:8": "ae2:molecular_assembler"
           },
           "ismain:1": 1,
           "name:8": "外星黑科技合成"
@@ -47301,7 +47301,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:molecular_assembler"
+              "id:8": "ae2:molecular_assembler"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47318,7 +47318,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:nether_quartz_wrench"
+            "id:8": "ae2:nether_quartz_wrench"
           },
           "ismain:1": 1,
           "name:8": "和gt机器自动化交互"
@@ -47403,7 +47403,7 @@
           "desc:8": "至此你大概已经可以出师了，这个模组的大多数功能你都会了。\n\n还想学点手段？那看看后面的这些内容吧。",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:sky_compass"
+            "id:8": "ae2:meteorite_compass"
           },
           "name:8": "选修课"
         }
@@ -47425,8 +47425,8 @@
           "desc:8": "我去，别，我的钱！\n\n咳咳。p2p，其实只是把两个地方进行“空间上的连接”的手段。举个例子，在一个红石p2p处输入红石信号，在另一个p2p处输出（两者之前已经连接）的话，另一个p2p就会原封不动给出相同强度的信号。别的种类的p2p也一样。\n\n默认的p2p是p2p-me，也就是传递网络频道。举个例子，假设有a网络和b网络，在b网络使用p2p贴在a网络的me控制器上作为输入，然后在另外一个地方用p2p输出这些频道，就可以达到用b网络只传输频道，a网络只提供频道的效果。这有时会让布线变得相当简洁，并且能高效利用频道。\n\n是不是有点晕，而且不知道p2p有什么意义？还是刚刚的例子，我们知道一个网络的一个玻璃线缆只能传输8个频道。但是，如果是使用p2p，你就可以在一条线缆上接8个p2p，每个p2p传输一个a网络的32个频道。这样，仅仅使用b网络的8个频道，我们就把a网络的频道高效利用起来了，至多可以传递256个。\n\n这些只是基础的，还有更多功能等待你的探索！详情去看百科吧。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 460,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:me_p2p_tunnel"
           },
           "name:8": "暴雷跑路"
         }
@@ -47453,8 +47453,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 460,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:me_p2p_tunnel"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47560,7 +47560,7 @@
           "desc:8": "这个设备最大的作用可能是当垃圾桶...制作奇点只是它的副业。\n\n制作奇点最好的投入的物品并不是圆石，其实是ae2fc里面流体离散器出完以后的水液滴。",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:condenser"
+            "id:8": "ae2:condenser"
           },
           "name:8": "从垃圾桶开始发展外星科技的可行性探索"
         }
@@ -47587,7 +47587,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:condenser"
+              "id:8": "ae2:condenser"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47604,8 +47604,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 516,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:fluix_covered_dense_cable"
           },
           "ismain:1": 1,
           "name:8": "四合一技术"
@@ -47633,8 +47633,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 516,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:fluix_covered_dense_cable"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47650,7 +47650,7 @@
           "desc:8": "并不能，它一次就能存一个。\n\n只有用它才能实现p2p的互通有无。记住，p2p在输入/输出上是可以一进多出的，但不能多进一出！\n\n...真的是这样吗？看下一个任务！",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:memory_card",
+            "id:8": "ae2:memory_card",
             "tag:10": {}
           },
           "name:8": "耐存王"
@@ -47678,7 +47678,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:memory_card",
+              "id:8": "ae2:memory_card",
               "tag:10": {}
             }
           },
@@ -47738,8 +47738,8 @@
           "desc:8": "想要使用便携终端？第一步，你需要在你的网络里面设置若干个me无线访问点，并往里面塞入增幅器来增大你能够使用终端的范围。这相当于制作能接收到网络信号的信号区。\n\n第二步，把你的便携终端在安全终端里面绑定一下。然后你就可以到处乱走的同时打开网络了！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 42,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:wireless_booster"
           },
           "name:8": "无线接入"
         }
@@ -47766,12 +47766,12 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:wireless_access_point"
+              "id:8": "ae2:wireless_access_point"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 42,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:wireless_booster"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47781,7 +47781,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:wireless_terminal",
+              "id:8": "ae2:wireless_terminal",
               "tag:10": {}
             }
           },
@@ -47798,7 +47798,7 @@
           "desc:8": "自主抉择。",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:wireless_crafting_terminal",
+            "id:8": "ae2:wireless_crafting_terminal",
             "tag:10": {}
           },
           "name:8": "更多便携设备"
@@ -47831,12 +47831,12 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:wireless_crafting_terminal",
+              "id:8": "ae2:wireless_crafting_terminal",
               "tag:10": {}
             },
             "1:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:wireless_pattern_terminal",
+              "id:8": "ae2:wireless_pattern_encoding_terminal",
               "tag:10": {}
             },
             "2:10": {
@@ -47859,8 +47859,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 140,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:quartz_fiber"
           },
           "ismain:1": 1,
           "name:8": "不起眼的小家伙"
@@ -47888,8 +47888,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 140,
-              "id:8": "appliedenergistics2:part"
+              "Damage:2": 0,
+              "id:8": "ae2:quartz_fiber"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47905,8 +47905,8 @@
           "desc:8": "我全都要！\n\n看教程去吧，这个量子纠缠的制造方法其实很好玩，我教你就没那么好玩了。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 47,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:singularity"
           },
           "name:8": "量子跃迁，还是量子纠缠"
         }
@@ -47933,8 +47933,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 2,
-              "Damage:2": 47,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:singularity"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47944,8 +47944,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 2,
-              "Damage:2": 48,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:quantum_entangled_singularity"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47961,7 +47961,7 @@
           "desc:8": "在有了ae2stuff以后，量子桥的作用被大幅度削弱了，但是它依然是跨纬度连接ae网络的唯一方法。它的耗电非常巨大，但是如果你都要用量子桥了，你可能也不在乎了。\n\n具体的构建方式同样不教你了，记得插卡。毕竟选修课不能全教啊！",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:quantum_ring"
+            "id:8": "ae2:quantum_ring"
           },
           "name:8": "桥牌"
         }
@@ -47988,11 +47988,11 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 16,
-              "id:8": "appliedenergistics2:quantum_ring"
+              "id:8": "ae2:quantum_ring"
             },
             "1:10": {
               "Count:3": 2,
-              "id:8": "appliedenergistics2:quantum_link"
+              "id:8": "ae2:quantum_link"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -48046,11 +48046,11 @@
             },
             "2:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:spatial_storage_cell_2_cubed"
+              "id:8": "ae2:spatial_storage_cell_2"
             },
             "3:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:view_cell"
+              "id:8": "ae2:view_cell"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -48066,7 +48066,7 @@
           "desc:8": "就像任务标题说的那样。此外，你不需要对这个东西供能（",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:cell_workbench"
+            "id:8": "ae2:cell_workbench"
           },
           "name:8": "配置你的元件"
         }
@@ -48093,7 +48093,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:cell_workbench"
+              "id:8": "ae2:cell_workbench"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -48109,8 +48109,8 @@
           "desc:8": "gcy余孽，好在我们不需要做太多。\n\n甚至可以用作覆盖板，进行最早期的自动化处理！详情请看《宝宝早教》。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 1,
-            "id:8": "gtsteam:gts_meta_item_1"
+            "Damage:2": 600,
+            "id:8": "gtqtcore:gtqt_meta_item_1"
           },
           "name:8": "谁家蒸汽部件"
         }
@@ -48143,13 +48143,13 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 1,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 600,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 601,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -48159,33 +48159,33 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 7,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 606,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 3,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 602,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             },
             "2:10": {
               "Count:3": 1,
-              "Damage:2": 8,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 607,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             },
             "3:10": {
               "Count:3": 1,
-              "Damage:2": 6,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 605,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             },
             "4:10": {
               "Count:3": 1,
-              "Damage:2": 4,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 603,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             },
             "5:10": {
               "Count:3": 1,
-              "Damage:2": 5,
-              "id:8": "gtsteam:gts_meta_item_1"
+              "Damage:2": 604,
+              "id:8": "gtqtcore:gtqt_meta_item_1"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -48923,8 +48923,8 @@
           "desc:8": "只是一台更大型的锻造锤。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 14,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1444,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "锤的太慢了"
         }
@@ -48956,8 +48956,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 14,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1444,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -52691,7 +52691,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "ethanedioic_acid"
+              "FluidName:8": "oxalic_acid"
             }
           },
           "name:8": "草（一种酸）"
@@ -52720,7 +52720,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethanedioic_acid"
+                "FluidName:8": "oxalic_acid"
               }
             }
           },
@@ -53101,7 +53101,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "ethylcyanoacetate"
+              "FluidName:8": "ethyl_cyanoacetate"
             }
           },
           "name:8": "加班"
@@ -53130,7 +53130,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethylcyanoacetate"
+                "FluidName:8": "ethyl_cyanoacetate"
               }
             }
           },
@@ -53150,7 +53150,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "cyanoacrylate"
+              "FluidName:8": "cyanoacrylate_polymer"
             }
           },
           "name:8": "连续加班"
@@ -53179,7 +53179,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "cyanoacrylate"
+                "FluidName:8": "cyanoacrylate_polymer"
               }
             }
           },
@@ -53482,7 +53482,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "gtqtspace:space_elevator"
+            "id:8": "gtqtcore:space_elevator_casing"
           },
           "ismain:1": 1,
           "name:8": "巨构工程3：太空电梯"
@@ -53515,7 +53515,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "gtqtspace:space_elevator"
+              "id:8": "gtqtcore:space_elevator_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -53533,7 +53533,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 2,
-            "id:8": "gtqtspace:space_elevator"
+            "id:8": "gtqtcore:space_elevator_casing"
           },
           "ismain:1": 1,
           "name:8": "竖着的柱子"
@@ -53560,7 +53560,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 2,
-              "id:8": "gtqtspace:space_elevator"
+              "id:8": "gtqtcore:space_elevator_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -53577,8 +53577,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 5,
-            "id:8": "gtqtspace:space_elevator"
+            "Damage:2": 0,
+            "id:8": "gtqtcore:space_elevator_motor_casing"
           },
           "ismain:1": 1,
           "name:8": "弹射起飞"
@@ -53604,8 +53604,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 5,
-              "id:8": "gtqtspace:space_elevator"
+              "Damage:2": 0,
+              "id:8": "gtqtcore:space_elevator_motor_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -53623,7 +53623,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 1,
-            "id:8": "gtqtspace:space_elevator"
+            "id:8": "gtqtcore:space_elevator_casing"
           },
           "ismain:1": 1,
           "name:8": "横着的柱子"
@@ -53650,7 +53650,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 1,
-              "id:8": "gtqtspace:space_elevator"
+              "id:8": "gtqtcore:space_elevator_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -53669,7 +53669,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 3,
-            "id:8": "gtqtspace:space_elevator"
+            "id:8": "gtqtcore:space_elevator_casing"
           },
           "ismain:1": 1,
           "name:8": "很贵的地板"
@@ -53696,7 +53696,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 3,
-              "id:8": "gtqtspace:space_elevator"
+              "id:8": "gtqtcore:space_elevator_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -53719,8 +53719,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 100,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1770,
+            "id:8": "gtqtcore:mte"
           },
           "ismain:1": 1,
           "name:8": "从宇宙到地球，千里一线牵"
@@ -53753,13 +53753,13 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 100,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1770,
+              "id:8": "gtqtcore:mte"
             },
             "1:10": {
               "Count:3": 1,
-              "Damage:2": 4,
-              "id:8": "gtqtspace:space_elevator"
+              "Damage:2": 0,
+              "id:8": "gtqtcore:space_elevator_cable"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -54952,8 +54952,8 @@
           "desc:8": "就像紫色心情一样没什么实际用途但看上去让人喜欢。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 22,
-            "id:8": "gcym:mte"
+            "Damage:2": 1221,
+            "id:8": "gregtech:mte"
           },
           "name:8": "电动紫色心情"
         }
@@ -54985,8 +54985,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 22,
-              "id:8": "gcym:mte"
+              "Damage:2": 1221,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -55049,7 +55049,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "pyrotheum"
+                "FluidName:8": "blazing_pyrotheum"
               }
             }
           },
@@ -55527,8 +55527,8 @@
           "desc:8": "还没什么用的",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 107,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1777,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "组装模块"
         }
@@ -55560,8 +55560,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 107,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1777,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -55577,8 +55577,8 @@
           "desc:8": "挖矿的",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 104,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1771,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "挖矿模块"
         }
@@ -55610,8 +55610,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 104,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1771,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -55627,8 +55627,8 @@
           "desc:8": "抽水的（我最喜欢这个）",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 101,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1774,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "抽水模块"
         }
@@ -55660,8 +55660,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 101,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1774,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -57781,7 +57781,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "peek"
+              "FluidName:8": "polyetheretherketone"
             }
           },
           "ismain:1": 1,
@@ -57819,7 +57819,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "peek"
+                "FluidName:8": "polyetheretherketone"
               }
             }
           },
@@ -58055,7 +58055,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "low_purity_naquadah_lotion"
+              "FluidName:8": "impure_naquadah_lotion"
             }
           },
           "name:8": "硅岩处理-乳酸菌"
@@ -58084,7 +58084,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "low_purity_naquadah_lotion"
+                "FluidName:8": "impure_naquadah_lotion"
               }
             }
           },
@@ -58104,7 +58104,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "low_purity_naquadah_solution"
+              "FluidName:8": "impure_naquadah_solution"
             }
           },
           "name:8": "硅岩处理-牛奶喝完了"
@@ -58133,7 +58133,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "low_purity_naquadah_solution"
+                "FluidName:8": "impure_naquadah_solution"
               }
             }
           },
@@ -58153,7 +58153,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "nqad"
+              "FluidName:8": "naquadah_adamantium_mixture"
             }
           },
           "name:8": "硅岩处理-好yd的名字啊"
@@ -58182,7 +58182,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "nqad"
+                "FluidName:8": "naquadah_adamantium_mixture"
               }
             }
           },
@@ -58245,7 +58245,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "high_purity_naquadah_solution"
+              "FluidName:8": "rich_naquadah_solution"
             }
           },
           "name:8": "孩子们，我回来了"
@@ -58274,7 +58274,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "high_purity_naquadah_solution"
+                "FluidName:8": "rich_naquadah_solution"
               }
             }
           },
@@ -60614,7 +60614,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "magic"
+                "FluidName:8": "mana"
               }
             },
             "3:10": {
@@ -61145,7 +61145,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 16,
-            "id:8": "drtech:meta_items_mymod",
+            "id:8": "drtech:meta_items",
             "tag:10": {
               "Charge:4": 25600000
             }
@@ -61161,7 +61161,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 16,
-              "id:8": "drtech:meta_items_mymod"
+              "id:8": "drtech:meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -61209,8 +61209,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 65,
-            "id:8": "gregtechfoodoption:mte"
+            "Damage:2": 753,
+            "id:8": "drtech:mte"
           },
           "name:8": "垃圾"
         }
@@ -61235,8 +61235,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 65,
-              "id:8": "gregtechfoodoption:mte"
+              "Damage:2": 753,
+              "id:8": "drtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -61266,8 +61266,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 16,
-            "id:8": "gcym:mte"
+            "Damage:2": 1215,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型流体固化机"
         }
@@ -61299,8 +61299,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 16,
-              "id:8": "gcym:mte"
+              "Damage:2": 1215,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -64447,8 +64447,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 53,
-              "id:8": "gregtechfoodoption:mte"
+              "Damage:2": 720,
+              "id:8": "drtech:mte"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -64567,7 +64567,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "ethanol"
+              "FluidName:8": "bio.ethanol"
             }
           },
           "name:8": "生物质副产"
@@ -64596,7 +64596,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "ethanol"
+                "FluidName:8": "bio.ethanol"
               }
             }
           },
@@ -65396,7 +65396,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 109,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "New Quest"
         }
@@ -65423,7 +65423,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 54,
-              "id:8": "gregtechfoodoption:gtfo_oredict_item"
+              "id:8": "drtech:food_ore_dict_item"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -65434,7 +65434,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 109,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -65648,8 +65648,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 3,
-            "id:8": "gcym:mte"
+            "Damage:2": 1202,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型电弧炉"
         }
@@ -65681,8 +65681,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 3,
-              "id:8": "gcym:mte"
+              "Damage:2": 1202,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -66783,8 +66783,8 @@
           "desc:8": "我的天啊，蒸汽线材轧机大人！\n\n1：2出线！！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 17,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1447,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "蒸汽时代的压线机？！"
         }
@@ -66816,8 +66816,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 17,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1447,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -67086,8 +67086,8 @@
           "desc:8": "一台蒸汽时代的离心机，只能离心固体，很遗憾。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 15,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1445,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "转的太慢了"
         }
@@ -67123,8 +67123,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 15,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1445,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -67843,8 +67843,8 @@
           "desc:8": "GCYM 添加的多方块结构中除了合金冶炼炉、电力聚爆压缩机和工业蒸汽轮机以外均支持并行控制仓。\n\n可在 GUI 内调节最大并行数。\n\n机制：设配方基准功率为 P0，多方块机器允许的最大输入功率为 Pm，并行控制仓确定的最大并行数为 N0，则实际并行数 N\u003dmin(N0，floor(Pm/P0))，总基准功率 PTB\u003dN×P0。\n\n若由于并行控制仓限制使得 4n\u003cPm/PTB\u003c4n+1，则机器额外进行 n 次超频。\n\n另外，当配方的电压等级等于多方块机器的电压等级时，并行控制仓不起作用，即机器单次运行只会处理一个配方。\n\n例：16 L 熔融铕 + 1 部分晶体芯片原料 \u003e\u003e\u003e\u003e\u003e\u003e 1 晶体芯片原料，基准功率为 480 EU/t，基准耗时 600s。\n\n多方块高压釜装有并行控制仓，由一个 IV 能源仓供电（最大输入功率为 8192 EU/t × 2A \u003d 16384 EU/t）\n\n最大并行数设为 8 时，功率为 15360 EU/t，耗时 300s（额外进行一次超频）；\n\n最大并行数设为 9 时，功率为 4320 EU/t，耗时 600s；\n\n最大并行数设为 89 时，功率为 16320 EU/t，耗时 600s（由于机器能源仓限制，单次运行最多只能处理 34 个配方）。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 50,
-            "id:8": "gcym:mte"
+            "Damage:2": 3330,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！"
         }
@@ -67856,8 +67856,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 50,
-              "id:8": "gcym:mte"
+              "Damage:2": 3330,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -70102,8 +70102,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 106,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1773,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "最终采矿"
         }
@@ -70115,8 +70115,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 106,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1773,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -71123,8 +71123,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 17,
-            "id:8": "gcym:mte"
+            "Damage:2": 1216,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型搅拌机"
         }
@@ -71156,8 +71156,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 17,
-              "id:8": "gcym:mte"
+              "Damage:2": 1216,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -72423,7 +72423,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 17,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "New Quest"
         }
@@ -72436,7 +72436,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 17,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -72447,7 +72447,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 44,
-              "id:8": "gregtechfoodoption:gtfo_oredict_item"
+              "id:8": "drtech:food_ore_dict_item"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -73570,7 +73570,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 60,
-            "id:8": "gtsteam:mte"
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "ULV发电"
         }
@@ -73583,7 +73583,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 60,
-              "id:8": "gtsteam:mte"
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -73593,8 +73593,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 61,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 62,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -74766,8 +74766,8 @@
           "desc:8": "我的天啊，卷板机大人！\n\n1：1出板！！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 18,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1448,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "蒸汽时代的卷板机？！"
         }
@@ -74799,8 +74799,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 18,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1448,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -79872,8 +79872,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 21,
-            "id:8": "gcym:mte"
+            "Damage:2": 1220,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型线材轧机"
         }
@@ -79905,8 +79905,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 21,
-              "id:8": "gcym:mte"
+              "Damage:2": 1220,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -80643,8 +80643,8 @@
           "desc:8": "G T + + + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 54,
-            "id:8": "gcym:mte"
+            "Damage:2": 3334,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！！！"
         }
@@ -80656,8 +80656,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 54,
-              "id:8": "gcym:mte"
+              "Damage:2": 3334,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -80792,8 +80792,8 @@
           "desc:8": "G T + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 52,
-            "id:8": "gcym:mte"
+            "Damage:2": 3332,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！"
         }
@@ -80805,8 +80805,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 52,
-              "id:8": "gcym:mte"
+              "Damage:2": 3332,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -84193,8 +84193,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 4,
-            "id:8": "gcym:mte"
+            "Damage:2": 1203,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型组装机"
         }
@@ -84226,8 +84226,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 4,
-              "id:8": "gcym:mte"
+              "Damage:2": 1203,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -84648,7 +84648,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 50,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "New Quest"
         }
@@ -84676,7 +84676,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 50,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -87393,7 +87393,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 225,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "彩虹社"
         }
@@ -87494,8 +87494,8 @@
           "desc:8": "没什么特别的，PCB前置。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 2,
-            "id:8": "gtqtcore:pcb_factory_casing"
+            "Damage:2": 0,
+            "id:8": "gtqtcore:pcb_casing"
           },
           "name:8": "1级PCB外壳"
         }
@@ -87520,8 +87520,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 2,
-              "id:8": "gtqtcore:pcb_factory_casing"
+              "Damage:2": 0,
+              "id:8": "gtqtcore:pcb_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -88485,7 +88485,7 @@
             "tag:10": {
               "Fluid:10": {
                 "Amount:3": 16000,
-                "FluidName:8": "diesel"
+                "FluidName:8": "fuel"
               }
             }
           },
@@ -88504,7 +88504,7 @@
               "tag:10": {
                 "Fluid:10": {
                   "Amount:3": 16000,
-                  "FluidName:8": "diesel"
+                  "FluidName:8": "fuel"
                 }
               }
             }
@@ -89361,8 +89361,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 10,
-            "id:8": "gcym:mte"
+            "Damage:2": 1209,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型提取机"
         }
@@ -89394,8 +89394,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 10,
-              "id:8": "gcym:mte"
+              "Damage:2": 1209,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -89800,8 +89800,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 102,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1775,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "流体模块升级"
         }
@@ -89813,8 +89813,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 102,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1775,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -90557,7 +90557,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 95,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "New Quest"
         }
@@ -90585,7 +90585,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 95,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -90934,8 +90934,8 @@
           "desc:8": "G T + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 51,
-            "id:8": "gcym:mte"
+            "Damage:2": 3331,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！"
         }
@@ -90947,8 +90947,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 51,
-              "id:8": "gcym:mte"
+              "Damage:2": 3331,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -92976,8 +92976,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 105,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1772,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "采矿升级"
         }
@@ -92989,8 +92989,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 105,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1772,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -93428,8 +93428,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 22,
-            "id:8": "gcym:mte"
+            "Damage:2": 1221,
+            "id:8": "gregtech:mte"
           },
           "name:8": "电力聚爆压缩机"
         }
@@ -93461,8 +93461,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 22,
-              "id:8": "gcym:mte"
+              "Damage:2": 1221,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -93692,8 +93692,8 @@
           "desc:8": "如果打野打到了，你可以利用这个搅拌机来搅拌合金窑需要的陶瓷。\n\n你想自己做一个？我也不拦着。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 53,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 223,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "ULV搅拌"
         }
@@ -93705,8 +93705,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 53,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 223,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -93780,8 +93780,8 @@
           "desc:8": "你还在为氧气不足而发愁吗？看看这条路线吧\n\n§2你需要MV电压的电解机，然后把水和食盐在一起电解，就可以得到氯酸钠和氢气\n\n§3随后电解氯酸钠，你就能获取大量的氢气、氯气还有钠粉",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 87,
-            "id:8": "gregtechfoodoption:meta_dust"
+            "Damage:2": 706,
+            "id:8": "gtqtcore:meta_dust"
           },
           "name:8": "高效水电解（MV）"
         }
@@ -93793,8 +93793,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 87,
-              "id:8": "gregtechfoodoption:meta_dust"
+              "Damage:2": 706,
+              "id:8": "gtqtcore:meta_dust"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -94092,8 +94092,8 @@
           "desc:8": "G T + + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 53,
-            "id:8": "gcym:mte"
+            "Damage:2": 3333,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！！"
         }
@@ -94105,8 +94105,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 53,
-              "id:8": "gcym:mte"
+              "Damage:2": 3333,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -94256,8 +94256,8 @@
           "desc:8": "G T + + + + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 55,
-            "id:8": "gcym:mte"
+            "Damage:2": 3335,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！！！！"
         }
@@ -94269,8 +94269,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 55,
-              "id:8": "gcym:mte"
+              "Damage:2": 3335,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -94316,8 +94316,8 @@
           "desc:8": "非常好用，可以搞搞单元什么的。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 43,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 213,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "ULV卷板"
         }
@@ -94329,8 +94329,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 43,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 213,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -95228,8 +95228,8 @@
           "desc:8": "G T + + + + + + + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 58,
-            "id:8": "gcym:mte"
+            "Damage:2": 3338,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！！！！！！！"
         }
@@ -95241,8 +95241,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 58,
-              "id:8": "gcym:mte"
+              "Damage:2": 3338,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -96571,7 +96571,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "peek"
+                "FluidName:8": "polyetheretherketone"
               }
             }
           },
@@ -98278,7 +98278,7 @@
           "desc:8": "No Description",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:facade",
+            "id:8": "ae2:facade",
             "tag:10": {
               "damage:3": 2,
               "item:8": "gregtech:warning_sign"
@@ -98432,8 +98432,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 25,
-            "id:8": "gcym:mte"
+            "Damage:2": 1224,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型电路组装机"
         }
@@ -98465,8 +98465,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 25,
-              "id:8": "gcym:mte"
+              "Damage:2": 1224,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -98482,8 +98482,8 @@
           "desc:8": "搅拌机",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 16,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1446,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "超级搅拌机"
         }
@@ -98519,8 +98519,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 16,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1446,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -99159,7 +99159,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 58,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "New Quest"
         }
@@ -99187,7 +99187,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 58,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -99337,8 +99337,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 5,
-            "id:8": "gcym:mte"
+            "Damage:2": 1204,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型高压釜"
         }
@@ -99370,8 +99370,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 5,
-              "id:8": "gcym:mte"
+              "Damage:2": 1204,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -100212,8 +100212,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 8,
-            "id:8": "gcym:mte"
+            "Damage:2": 1207,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型离心机"
         }
@@ -100245,8 +100245,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 8,
-              "id:8": "gcym:mte"
+              "Damage:2": 1207,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -101156,7 +101156,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 46,
-            "id:8": "gregtechfoodoption:gtfo_oredict_item"
+            "id:8": "drtech:food_ore_dict_item"
           },
           "name:8": "New Quest"
         }
@@ -101184,7 +101184,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 46,
-              "id:8": "gregtechfoodoption:gtfo_oredict_item"
+              "id:8": "drtech:food_ore_dict_item"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -103208,8 +103208,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 1,
-            "id:8": "gcym:mte"
+            "Damage:2": 1200,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型研磨机"
         }
@@ -103241,8 +103241,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 1,
-              "id:8": "gcym:mte"
+              "Damage:2": 1200,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -103573,8 +103573,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 15,
-            "id:8": "gcym:mte"
+            "Damage:2": 1214,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型压模机"
         }
@@ -103606,8 +103606,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 15,
-              "id:8": "gcym:mte"
+              "Damage:2": 1214,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -103625,7 +103625,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 17,
-            "id:8": "drtech:meta_items_mymod",
+            "id:8": "drtech:meta_items",
             "tag:10": {
               "Charge:4": 12800000
             }
@@ -104625,7 +104625,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 15,
-            "id:8": "drtech:meta_items_mymod",
+            "id:8": "drtech:meta_items",
             "tag:10": {
               "Charge:4": 25600000
             }
@@ -104641,7 +104641,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 15,
-              "id:8": "drtech:meta_items_mymod"
+              "id:8": "drtech:meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -104797,8 +104797,8 @@
           "desc:8": "可以把你的PCB工厂升到二级，并且解锁超频。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 3,
-            "id:8": "gtqtcore:pcb_factory_casing"
+            "Damage:2": 1,
+            "id:8": "gtqtcore:pcb_casing"
           },
           "name:8": "2级PCB外壳"
         }
@@ -104823,8 +104823,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 3,
-              "id:8": "gtqtcore:pcb_factory_casing"
+              "Damage:2": 1,
+              "id:8": "gtqtcore:pcb_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -104867,8 +104867,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 56,
-            "id:8": "appliedenergistics2:part"
+            "Damage:2": 0,
+            "id:8": "ae2:fluix_smart_cable"
           },
           "ismain:1": 1,
           "name:8": "频道机制"
@@ -105170,7 +105170,7 @@
             "id:8": "forge:bucketfilled",
             "tag:10": {
               "Amount:3": 1000,
-              "FluidName:8": "biooil"
+              "FluidName:8": "bio_oil"
             }
           },
           "name:8": "生物原油"
@@ -105199,7 +105199,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "biooil"
+                "FluidName:8": "bio_oil"
               }
             }
           },
@@ -105245,7 +105245,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 98,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "New Quest"
         }
@@ -105258,7 +105258,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 47,
-              "id:8": "gregtechfoodoption:gtfo_oredict_item"
+              "id:8": "drtech:food_ore_dict_item"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -105269,7 +105269,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 48,
-              "id:8": "gregtechfoodoption:gtfo_oredict_item"
+              "id:8": "drtech:food_ore_dict_item"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -105280,7 +105280,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 49,
-              "id:8": "gregtechfoodoption:gtfo_oredict_item"
+              "id:8": "drtech:food_ore_dict_item"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -105291,7 +105291,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 98,
-              "id:8": "gregtechfoodoption:gtfo_meta_item"
+              "id:8": "drtech:food_meta_items"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -106388,8 +106388,8 @@
           "desc:8": "高速下单，一仓多用！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 1,
-            "id:8": "gregtech:gtqt_meta_item_0"
+            "Damage:2": 297,
+            "id:8": "gregtech:meta_item_1"
           },
           "name:8": "可编程电路"
         }
@@ -106401,8 +106401,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 1,
-              "id:8": "gregtech:gtqt_meta_item_0"
+              "Damage:2": 297,
+              "id:8": "gregtech:meta_item_1"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -106733,8 +106733,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 13,
-            "id:8": "gcym:mte"
+            "Damage:2": 1212,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型电解机"
         }
@@ -106766,8 +106766,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 13,
-              "id:8": "gcym:mte"
+              "Damage:2": 1212,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -106926,8 +106926,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 11,
-            "id:8": "gcym:mte"
+            "Damage:2": 1210,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型切割机"
         }
@@ -106959,8 +106959,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 11,
-              "id:8": "gcym:mte"
+              "Damage:2": 1210,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -106976,8 +106976,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 32,
-            "id:8": "gcym:mte"
+            "Damage:2": 1235,
+            "id:8": "gregtech:mte"
           },
           "name:8": "合金冶炼炉"
         }
@@ -107009,8 +107009,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 32,
-              "id:8": "gcym:mte"
+              "Damage:2": 1235,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -107059,8 +107059,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 30,
-            "id:8": "gcym:mte"
+            "Damage:2": 1233,
+            "id:8": "gregtech:mte"
           },
           "name:8": "转底炉"
         }
@@ -107092,8 +107092,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 30,
-              "id:8": "gcym:mte"
+              "Damage:2": 1233,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -108402,8 +108402,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 6,
-            "id:8": "gcym:mte"
+            "Damage:2": 1205,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型辊压机"
         }
@@ -108435,8 +108435,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 6,
-              "id:8": "gcym:mte"
+              "Damage:2": 1205,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -108950,8 +108950,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 18,
-            "id:8": "gcym:mte"
+            "Damage:2": 1217,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型打包机"
         }
@@ -108983,8 +108983,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 18,
-              "id:8": "gcym:mte"
+              "Damage:2": 1217,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -109185,8 +109185,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 12,
-            "id:8": "gcym:mte"
+            "Damage:2": 1211,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型蒸馏机"
         }
@@ -109218,8 +109218,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 12,
-              "id:8": "gcym:mte"
+              "Damage:2": 1211,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -109564,8 +109564,8 @@
           "desc:8": "G T + + + + + + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 57,
-            "id:8": "gcym:mte"
+            "Damage:2": 3337,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！！！！！！"
         }
@@ -109577,8 +109577,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 57,
-              "id:8": "gcym:mte"
+              "Damage:2": 3337,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -109735,7 +109735,7 @@
             "0:10": {
               "Count:3": 1,
               "Damage:2": 21,
-              "id:8": "drtech:meta_items_mymod",
+              "id:8": "drtech:meta_items",
               "tag:10": {
                 "Charge:4": 1200000
               }
@@ -113202,8 +113202,8 @@
           "desc:8": "你应该暂时还用不到。不过，之后你可以用它把PCB升级到三级。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 4,
-            "id:8": "gtqtcore:pcb_factory_casing"
+            "Damage:2": 2,
+            "id:8": "gtqtcore:pcb_casing"
           },
           "name:8": "3级PCB外壳"
         }
@@ -113228,8 +113228,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 4,
-              "id:8": "gtqtcore:pcb_factory_casing"
+              "Damage:2": 2,
+              "id:8": "gtqtcore:pcb_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -113277,8 +113277,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 20,
-            "id:8": "gcym:mte"
+            "Damage:2": 1219,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型筛选器"
         }
@@ -113310,8 +113310,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 20,
-              "id:8": "gcym:mte"
+              "Damage:2": 1219,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -113354,8 +113354,8 @@
           "desc:8": "我要报警了喂，我都不知道为什么要说“对不起，厂妹”。你们这帮hentai！\n\n咳咳。其实我是云玩家，我没用过。具体而言，首先你需要一个可编程电路覆盖板，贴在输入总线（或者，单方块机器）上。他会自动识别可编程电路，然后修改编程电路，在最后输出的时候加上可编程电路。这样，你的可编程电路就不会消耗了。\n\n然后，将可编程电路直接写进你的样板，记得看清对应数字。之后，只要你的ae系统里有一个可编程电路，你就可以一直下单而不需要调机器的电路了。\n\n查看可编程电路的tooltip做进一步学习叭！",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 1,
-            "id:8": "gregtech:gtqt_meta_item_0"
+            "Damage:2": 297,
+            "id:8": "gregtech:meta_item_1"
           },
           "name:8": "可编程电路（小时候对厂妹犯错了）"
         }
@@ -113382,8 +113382,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 1,
-              "id:8": "gregtech:gtqt_meta_item_0"
+              "Damage:2": 297,
+              "id:8": "gregtech:meta_item_1"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -114420,8 +114420,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 19,
-            "id:8": "gcym:mte"
+            "Damage:2": 1218,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型精密激光蚀刻机"
         }
@@ -114453,8 +114453,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 19,
-              "id:8": "gcym:mte"
+              "Damage:2": 1218,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -114522,8 +114522,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 7,
-            "id:8": "gcym:mte"
+            "Damage:2": 1206,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型酿造机"
         }
@@ -114555,8 +114555,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 7,
-              "id:8": "gcym:mte"
+              "Damage:2": 1206,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -116804,8 +116804,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 8,
-            "id:8": "gtqtcore:multiblock_casing5"
+            "Damage:2": 3,
+            "id:8": "gtqtcore:precise_assembler_casing"
           },
           "ismain:1": 1,
           "name:8": "升级你的精密组装机"
@@ -116854,8 +116854,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 8,
-              "id:8": "gtqtcore:multiblock_casing5"
+              "Damage:2": 3,
+              "id:8": "gtqtcore:precise_assembler_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -117293,8 +117293,8 @@
           "desc:8": "非常好用，真的。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 57,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 228,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "ULV轧线"
         }
@@ -117306,8 +117306,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 57,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 228,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -118160,8 +118160,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 31,
-            "id:8": "gcym:mte"
+            "Damage:2": 1234,
+            "id:8": "gregtech:mte"
           },
           "name:8": "批量真空冷冻机"
         }
@@ -118193,8 +118193,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 31,
-              "id:8": "gcym:mte"
+              "Damage:2": 1234,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -120447,8 +120447,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 33,
-            "id:8": "gcym:mte"
+            "Damage:2": 1236,
+            "id:8": "gregtech:mte"
           },
           "name:8": "批量化学反应釜"
         }
@@ -120480,8 +120480,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 33,
-              "id:8": "gcym:mte"
+              "Damage:2": 1236,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -121030,8 +121030,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 14,
-            "id:8": "gcym:mte"
+            "Damage:2": 1213,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型电磁铁"
         }
@@ -121063,8 +121063,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 14,
-              "id:8": "gcym:mte"
+              "Damage:2": 1213,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -122932,8 +122932,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 103,
-            "id:8": "gtqtspace:mte"
+            "Damage:2": 1776,
+            "id:8": "gtqtcore:mte"
           },
           "name:8": "最终采液"
         }
@@ -122945,8 +122945,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 103,
-              "id:8": "gtqtspace:mte"
+              "Damage:2": 1776,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -123622,8 +123622,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 6,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1403,
+              "id:8": "gtqtcore:mte"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -125428,7 +125428,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 19,
-            "id:8": "gregtechfoodoption:gtfo_meta_item"
+            "id:8": "drtech:food_meta_items"
           },
           "name:8": "最常用的塑料：聚乙烯（PE）"
         }
@@ -125487,8 +125487,8 @@
           "desc:8": "可以无中生有，但是不好用，建议还是去商店兑换一个种植站。\n\n这里有一笔不错的交易，让你开始第一次林业革命（？）\n\n等到 ZPM 了极限工业温室倒是发挥作用了，现在是一点用都没有。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 65,
-            "id:8": "gregtechfoodoption:mte"
+            "Damage:2": 753,
+            "id:8": "drtech:mte"
           },
           "name:8": "绿色革命"
         }
@@ -125512,8 +125512,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 65,
-              "id:8": "gregtechfoodoption:mte"
+              "Damage:2": 753,
+              "id:8": "drtech:mte"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -125523,7 +125523,7 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 16,
-              "id:8": "gregtechfoodoption:gtfo_glass_casing"
+              "id:8": "drtech:food_glass_casing"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -125766,7 +125766,7 @@
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 21,
-            "id:8": "drtech:meta_items_mymod",
+            "id:8": "drtech:meta_items",
             "tag:10": {
               "Charge:4": 1200000
             }
@@ -126839,8 +126839,8 @@
           "desc:8": "来自GCYM的有点杂鱼的大机器。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 9,
-            "id:8": "gcym:mte"
+            "Damage:2": 1208,
+            "id:8": "gregtech:mte"
           },
           "name:8": "大型化学浸洗机"
         }
@@ -126872,8 +126872,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 9,
-              "id:8": "gcym:mte"
+              "Damage:2": 1208,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -130517,8 +130517,8 @@
           "desc:8": "G T + + + + + + +",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 56,
-            "id:8": "gcym:mte"
+            "Damage:2": 3336,
+            "id:8": "gregtech:mte"
           },
           "name:8": "增加并行！！！！！！！"
         }
@@ -130530,8 +130530,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 56,
-              "id:8": "gcym:mte"
+              "Damage:2": 3336,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -148959,8 +148959,8 @@
           "desc:8": "爱来自114514并行的并行控制仓。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 2,
-            "id:8": "gcym:mte"
+            "Damage:2": 1201,
+            "id:8": "gregtech:mte"
           },
           "name:8": "产能升级"
         }
