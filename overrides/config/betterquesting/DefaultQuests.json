@@ -12701,7 +12701,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "gtfo_stearin"
+                "FluidName:8": "stearin"
               }
             }
           },
@@ -47229,7 +47229,7 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:encoded_pattern"
+            "id:8": "ae2:crafting_pattern"
           },
           "ismain:1": 1,
           "name:8": "你等这个等多久了？"
@@ -61772,7 +61772,7 @@
               "id:8": "forge:bucketfilled",
               "tag:10": {
                 "Amount:3": 1000,
-                "FluidName:8": "gtfo_acetaldehyde"
+                "FluidName:8": "acetaldehyde"
               }
             },
             "2:10": {
@@ -116320,8 +116320,8 @@
           "desc:8": "可以抽水",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 30,
-            "id:8": "gtsteam:mte"
+            "Damage:2": 1004,
+            "id:8": "gregtech:mte"
           },
           "name:8": "超级抽水王"
         }
@@ -116357,8 +116357,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 30,
-              "id:8": "gtsteam:mte"
+              "Damage:2": 1004,
+              "id:8": "gregtech:mte"
             }
           },
           "taskID:8": "bq_standard:retrieval"
