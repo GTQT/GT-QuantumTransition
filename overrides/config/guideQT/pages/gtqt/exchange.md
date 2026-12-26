@@ -48,4 +48,4 @@ $$R_{\text{temp}} = \left\lfloor \frac{P_{\text{paid}}}{5} \cdot \frac{\min(T_{\
 - **热回流已满**：加速抽取热态 L2 冷媒送回再生器。
 - **已达 20% 上限**：模块已吃满该主机的最大折扣，无需继续加注。
 
-冷媒闭环与再生排热详见 <a href="page:gtqt/refrigeration">L2 冷媒首充、再生与排热</a>。
+冷媒闭环、集中冷站与 LuV+ 无线冷热中继（`848`）详见 <a href="page:gtqt/refrigeration">L2 冷媒首充、再生与排热</a>。
