@@ -45600,8 +45600,8 @@
           "desc:8": "你可以用ae存储流体！而且，还算是比较划算的呢。\n\n这个流体组件很贵，你可以看看边上的强化 版，虽然更贵但是提供了更多类型。",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 54,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_1k"
           },
           "name:8": "最小的流体存储组件-1k"
         }
@@ -45628,8 +45628,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 54,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_1k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45917,8 +45917,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 55,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_4k"
           },
           "name:8": "4k"
         }
@@ -45945,8 +45945,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 55,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_4k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -45962,8 +45962,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 56,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_16k"
           },
           "name:8": "16k"
         }
@@ -45990,8 +45990,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 56,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_16k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -46751,7 +46751,8 @@
           "frame:8": "GATE",
           "icon:10": {
             "Count:3": 1,
-            "id:8": "appliedenergistics2:interface"
+            "Damage:2": 0,
+            "id:8": "ae2:interface"
           },
           "ismain:1": 1,
           "name:8": "ae之魂"
@@ -46779,7 +46780,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "id:8": "appliedenergistics2:interface"
+              "Damage:2": 0,
+              "id:8": "ae2:interface"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -47207,8 +47209,8 @@
             },
             "2:10": {
               "Count:3": 1,
-              "Damage:2": 59,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:quantum_bridge_card"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -119564,8 +119566,8 @@
           "desc:8": "",
           "icon:10": {
             "Count:3": 1,
-            "Damage:2": 56,
-            "id:8": "appliedenergistics2:material"
+            "Damage:2": 0,
+            "id:8": "ae2:cell_component_64k"
           },
           "name:8": "64k"
         }
@@ -119592,8 +119594,8 @@
           "requiredItems:9": {
             "0:10": {
               "Count:3": 1,
-              "Damage:2": 57,
-              "id:8": "appliedenergistics2:material"
+              "Damage:2": 0,
+              "id:8": "ae2:cell_component_64k"
             }
           },
           "taskID:8": "bq_standard:retrieval"
